@@ -40,7 +40,8 @@ const subpostCount = !isSubpost(entry.id) ? await getSubpostCount(entry.id) : 0
             alt={entry.data.title}
             width={1200}
             height={630}
-            class="object-cover"
+            position="top"
+            class="object-cover object-top"
           />
         </div>
       )

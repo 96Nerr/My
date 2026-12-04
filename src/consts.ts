@@ -35,6 +35,9 @@ export const SOCIAL_LINKS: SocialLink[] = [
   href: 'https://mail.google.com/mail/?view=cm&fs=1&to=naufalriper03@gmail.com',
   label: 'Email',
   },
+  { href: '/projects', label: 'projects'
+    
+  },
 ]
 
 export const ICON_MAP: IconMap = {
@@ -44,3 +47,14 @@ export const ICON_MAP: IconMap = {
   Twitter: 'lucide:twitter',
   Email: 'lucide:mail',
 }
+
+export const PROJECTS = [
+  {
+    title: 'Cakelytics',
+    description: 'Deskripsi singkat project.',
+    tags: ['Astro', 'TypeScript'],
+    github: 'https://github.com/96Nerr/nama-repo',
+    demo: '',
+  },
+  // tambah project lain di sini
+]
