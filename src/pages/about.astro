@@ -17,28 +17,32 @@ const projects = await getAllProjects()
     <div class="min-w-full">
       <div class="prose mb-8">
         <p class="mt-0">
-          astro-erudite is an opinionated, unstyled static blogging template
-          that prioritizes simplicity and performance, built with <Link
-            href="https://astro.build"
-            external
-            underline>Astro</Link
-          >, <Link href="https://tailwindcss.com" external underline
-            >Tailwind</Link
-          >, and <Link href="https://ui.shadcn.com" external underline
-            >shadcn/ui</Link
-          >. It provides a clean foundation for your content while being
-          extremely easy to customize.
+          Hi, I'm Naufal Ridho Permana, also known as Nerr. I'm a Computer
+          Science student at Universitas Negeri Semarang with a strong interest
+          in Cyber Security, especially Reverse Engineering and Malware
+          Analysis, which is the career path I'm aiming for.
         </p>
         <p>
-          To learn more about the philosophy behind this template, check out the
-          following blog post: <Link
-            href="/blog/the-state-of-static-blogs"
-            underline>The State of Static Blogs in 2024</Link
+          I'm active in the I-Secret Networking division and the Codelines IT
+          Security division at UNNES, where I run regular training on
+          networking basics and introductory CTF. I've also mentored at Netcamp
+          and at the DevXperience bootcamp.
+        </p>
+        <p>
+          On the competition side, I won 1st place in Cyber Security at GEMATIK
+          VI (Universitas Teknokrat Indonesia, November 2026) and placed in the
+          Top 9 at RECURSION 2.0 (Universitas Hasanuddin, October 2026).
+        </p>
+        <p>
+          You can find my code on <Link
+            href="https://github.com/96Nerr"
+            external
+            underline>GitHub</Link
           >.
         </p>
       </div>
 
-      <h2 class="mb-4 text-2xl font-medium">Example Projects Listing</h2>
+      <h2 class="mb-4 text-2xl font-medium">Projects</h2>
       <div class="flex flex-col gap-4">
         {projects.map((project) => <ProjectCard project={project} />)}
       </div>
