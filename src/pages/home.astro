@@ -84,7 +84,7 @@ import Layout from '@/layouts/layout.astro'
   </main>
 
     <script>
-    const navigation = performance.getEntriesByType("navigation")[0];
+    const navigation = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
 
   if (navigation?.type === "reload") {
     window.location.replace("/");
